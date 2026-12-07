@@ -1,0 +1,6 @@
+Options -Indexes
+
+# Keep local configuration and PHP helper files out of direct requests.
+<FilesMatch "^(?:_[^/]+\.php|config\.local.*\.php|\..*)$">
+    Require all denied
+</FilesMatch>
